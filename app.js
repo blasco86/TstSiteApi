@@ -77,7 +77,7 @@ app.get('/', (req, res) => {
     const status = {
         resultado: 'ok',
         mensaje: 'TstSite API Operativa',
-        version: '2.5.1',
+        version: '2.5.2',
         entorno: process.env.NODE_ENV || 'tst'
     };
 
